@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — David Aliu-Otokiti </title>
+  <meta name="description" content="Get in touch with David Aliu-Otokiti .">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">David Aliu-Otokiti<span class="dot">.</span>dev</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span></button>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-bottom:32px;">
+      <div class="container">
+        <h1>Get in Touch</h1>
+        <p style="max-width:60ch;color:var(--ink-soft);">
+          Whether it's about an internship, a collaboration, or just to talk about a project —
+          send a message and I'll get back to you.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt" style="padding-top:0;border-top:1px solid var(--line);">
+      <div class="container contact-layout">
+
+        <!-- ===================== FORM ===================== -->
+        <form id="contact-form" class="contact-form" novalidate>
+          <div id="form-status" class="form-status" role="alert"></div>
+
+          <div class="form-row" id="row-name">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Jordan Adeyemi" autocomplete="name">
+            <span class="error-msg" id="error-name"></span>
+          </div>
+
+          <div class="form-row" id="row-email">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+            <span class="error-msg" id="error-email"></span>
+          </div>
+
+          <div class="form-row" id="row-phone">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="08012345678" autocomplete="tel">
+            <span class="error-msg" id="error-phone"></span>
+          </div>
+
+          <div class="form-row" id="row-message">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="What would you like to say?"></textarea>
+            <span class="error-msg" id="error-message"></span>
+          </div>
+
+          <button type="submit" class="btn btn-amber" style="justify-content:center;">Send message</button>
+        </form>
+
+        <!-- ===================== INFO PANEL ===================== -->
+        <div class="contact-info">
+          <div class="info-card">
+            <h3>Direct contact</h3>
+            <ul class="info-list">
+              <li><span class="k">Email</span> d.aliu-otokiti0060@miva.com</li>
+              <li><span class="k">Phone</span> +234 8188360811</li>
+              <li><span class="k">Location</span> Lagos, Nigeria</li>
+              <li><span class="k">GitHub</span> github.com/dayveed24</li>
+            </ul>
+          </div>
+
+          <div class="info-card" style="background:var(--paper-raised);color:var(--ink);border:1px solid var(--line);">
+            <h3 style="color:var(--navy-deep);">Availability</h3>
+            <table class="availability-table">
+              <thead>
+                <tr><th>Day</th><th>Hours</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Monday – Friday</td><td>4:00 PM – 8:00 PM</td></tr>
+                <tr><td>Saturday</td><td>10:00 AM – 2:00 PM</td></tr>
+                <tr><td>Sunday</td><td>Not available</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://github.com/dayveed24" target="_blank" rel="noopener">GitHub</a>
+        <!-- <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> -->
+        <a href="mailto:d.aliu-otokiti0060@miva.com">Email</a>
+      </div>
+      <p>&copy; <span id="year"></span> David Aliu-Otokiti.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

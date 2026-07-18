@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — David Aliu-Otokiti </title>
+  <meta name="description" content="A selection of academic and personal software projects.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">David Aliu-Otokiti<span class="dot">.</span>dev</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span></button>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-bottom:40px;">
+      <div class="container">
+        <h1>Projects</h1>
+        <p style="max-width:60ch;color:var(--ink-soft);">
+          A selection of things I've built for coursework, hackathons, and my own curiosity.
+          Each card links to a repository or live demo.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt" style="padding-top:0;border-top:1px solid var(--line);">
+      <div class="container">
+        <div class="project-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card">
+            <img class="project-thumb"
+                 src="images/project-malaria.jpg"
+                 alt="Screenshot of the malaria detection web application interface"
+                 onerror="this.src='https://placehold.co/600x400/7A8B6F/F7F5EF?text=Malaria+Detection+App'">
+            <div class="project-body">
+              <h3>Malaria Detection Web App</h3>
+              <div class="project-tags">
+                <span class="chip">Python</span>
+                <span class="chip">FastAPI</span>
+                <span class="chip">Angular</span>
+              </div>
+              <p>
+                A diagnostic support tool that classifies blood-smear and RDT strip images using
+                a fine-tuned EfficientNet-B0 model. The FastAPI backend serves predictions to an
+                Angular frontend with a signals-based state layer.
+              </p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live demo →</a>
+                <a href="#" target="_blank" rel="noopener">Source code →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <img class="project-thumb"
+                 src="images/project-auth.jpg"
+                 alt="Screenshot of the secure login system with two-factor authentication"
+                 onerror="this.src='https://placehold.co/600x400/2C4A5E/F7F5EF?text=Secure+Login+System'">
+            <div class="project-body">
+              <h3>Secure Login System with 2FA</h3>
+              <div class="project-tags">
+                <span class="chip">Angular</span>
+                <span class="chip">TypeScript</span>
+                <span class="chip">MFA/OTP</span>
+              </div>
+              <p>
+                An authentication flow layered with one-time-passcode verification. Built a typed
+                <code>AuthService</code>, a standalone token-entry modal, and clear success/error
+                states throughout the login journey.
+              </p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live demo →</a>
+                <a href="#" target="_blank" rel="noopener">Source code →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <img class="project-thumb"
+                 src="images/project-banking.jpg"
+                 alt="Screenshot of the diaspora banking self-service portal"
+                 onerror="this.src='https://placehold.co/600x400/D3922A/1E2430?text=Banking+Self-Service+Portal'">
+            <div class="project-body">
+              <h3>Diaspora Banking Self-Service Portal</h3>
+              <div class="project-tags">
+                <span class="chip">Angular</span>
+                <span class="chip">RxJS</span>
+                <span class="chip">SCSS</span>
+              </div>
+              <p>
+                A multi-step onboarding and document-upload experience for a banking client, with
+                field-level encryption, a custom notification system, and a component design
+                system built from scratch.
+              </p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Case study →</a>
+                <a href="#" target="_blank" rel="noopener">Source code →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <img class="project-thumb"
+                 src="images/project-planner.jpg"
+                 alt="Screenshot of this academic planner interface"
+                 onerror="this.src='https://placehold.co/600x400/B5544A/F7F5EF?text=Academic+Planner'">
+            <div class="project-body">
+              <h3>This Academic Planner</h3>
+              <div class="project-tags">
+                <span class="chip">JavaScript</span>
+                <span class="chip">DOM APIs</span>
+                <span class="chip">localStorage</span>
+              </div>
+              <p>
+                The task manager on this very site — add, complete, filter, and delete academic
+                tasks, all persisted in the browser with vanilla JavaScript and no dependencies.
+              </p>
+              <div class="project-links">
+                <a href="planner.html">Try it live →</a>
+                <a href="#" target="_blank" rel="noopener">Source code →</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://github.com/dayveed24" target="_blank" rel="noopener">GitHub</a>
+        <!-- <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> -->
+        <a href="mailto:d.aliu-otokiti0060@miva.com">Email</a>
+      </div>
+      <p>&copy; <span id="year"></span> David Aliu-Otokiti.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

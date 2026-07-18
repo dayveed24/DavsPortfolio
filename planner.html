@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Planner — David Aliu-Otokiti </title>
+  <meta name="description" content="Interactive academic task planner: add, complete, filter, and delete tasks.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">David Aliu-Otokiti<span class="dot">.</span>dev</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span></button>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html" aria-current="page">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-bottom:32px;">
+      <div class="container">
+        <h1>Academic Planner</h1>
+        <p style="max-width:60ch;color:var(--ink-soft);">
+          A running list of assignments, readings, and deadlines. Add a task, check it off when
+          it's done, or clear it out entirely. Everything is saved in your browser, so it's
+          still here next time you visit.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt" style="padding-top:0;border-top:1px solid var(--line);">
+      <div class="container">
+        <div class="planner-wrap">
+
+          <div class="planner-header">
+            <div>
+              <h2>Task Board</h2>
+              
+            </div>
+            <div class="planner-stats">
+              <span>Total: <strong id="stat-total">0</strong></span>
+              <span>Pending: <strong id="stat-pending">0</strong></span>
+              <span>Done: <strong id="stat-done">0</strong></span>
+            </div>
+          </div>
+
+          <!-- Add Task Form -->
+          <form id="task-form" class="task-form" novalidate>
+            <div class="field" style="grid-column: span 1;">
+              <label for="task-title">Task</label>
+              <input type="text" id="task-title" name="title" placeholder="e.g. Finish COS 106 term project" required>
+            </div>
+            <div class="field">
+              <label for="task-due">Due date</label>
+              <input type="date" id="task-due" name="due">
+            </div>
+            <div class="field">
+              <label for="task-priority">Priority</label>
+              <select id="task-priority" name="priority">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+              </select>
+            </div>
+            <div class="field field-submit">
+              <button type="submit" class="btn btn-amber" style="width:100%;justify-content:center;">+ Add task</button>
+            </div>
+          </form>
+
+          <!-- Filters -->
+          <div class="planner-filters">
+            <div class="filter-group" role="group" aria-label="Filter tasks">
+              <button class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter-btn" data-filter="pending" aria-pressed="false">Pending</button>
+              <button class="filter-btn" data-filter="done" aria-pressed="false">Completed</button>
+            </div>
+            <button id="clear-completed" class="btn btn-outline btn-sm">Clear completed</button>
+          </div>
+
+          <!-- Task list (rendered by JavaScript) -->
+          <ul id="task-list" class="task-list ruled-bg" aria-live="polite">
+            <!-- Tasks are injected here by js/planner.js -->
+          </ul>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+ <footer class="site-footer">
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://github.com/dayveed24" target="_blank" rel="noopener">GitHub</a>
+        <!-- <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> -->
+        <a href="mailto:d.aliu-otokiti0060@miva.com">Email</a>
+      </div>
+      <p>&copy; <span id="year"></span> David Aliu-Otokiti.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/planner.js"></script>
+</body>
+</html>

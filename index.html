@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Aliu-Otokiti  — Student Portfolio</title>
+  <meta name="description" content="Personal academic portfolio and student management platform for David Aliu-Otokiti, Computer Science student.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">David Aliu-Otokiti<span class="dot">.</span>dev</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span></button>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">100 Level · Data Science</span>
+          <h1>Hi, I'm <em>David Aliu-Otokiti</em> — I build things and take good notes.</h1>
+          <p class="lede">
+            A 100-level Data Science student who loves finding patterns in messy data, 
+            building clean visual stories from raw numbers, and documenting every breakthrough 
+            along the way. This site is my academic notebook: a space for my portfolio, study plans, 
+            and everything I learn on my journey at MIVA.
+          </p>
+            <!-- <div class="hero-actions">
+              <a href="projects.html" class="btn">View my projects</a>
+              <a href="contact.html" class="btn btn-outline">Get in touch</a>
+            </div> -->
+          <div class="hero-meta">
+            <span class="chip">📍 Lagos, Nigeria</span>
+            <span class="chip">🎓 Data Science , Class of 2026</span>
+            <span class="chip">💻 MIVA University</span>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <img
+            src="images/profile.jpeg"
+            alt="Portrait of David Aliu-Otokiti"
+            class="hero-photo"
+            onerror="this.src='https://placehold.co/320x380/2C4A5E/F7F5EF?text=Your+Photo+Here'">
+         </div>
+      </div>
+    </section>
+
+    <!-- ===================== BIOGRAPHY ===================== -->
+    <section class="section section-alt">
+      <div class="container two-col">
+        <div>
+          <span class="eyebrow">// About this page</span>
+          <h2>A short biography</h2>
+          <p>
+            I'm a data Science undergraduate with a habit of picking projects that are
+            slightly harder than I'm ready for. It's usually how I learn the most. My recent
+            work spans web applications built with modern JavaScript frameworks and a machine
+            learning project applied to healthcare diagnostics. Outside of coursework, I mentor
+            first-year students in a campus coding club and spend an unreasonable amount of time
+            reorganizing my task list.
+          </p>
+          <p>
+            Off-campus, I'm usually reading science fiction, running long distances slowly, or
+            arguing that tabs are better than spaces (they are not, but I enjoy the argument).
+          </p>
+          <a href="about.html" class="btn btn-outline btn-sm">Read the full story →</a>
+        </div>
+
+        <div>
+          <h2>Quick facts</h2>
+          <table class="bio-table">
+            <tr><td>Full name</td><td>David Aliu-Otokiti </td></tr>
+            <tr><td>Programme</td><td>Data Science</td></tr>
+            <tr><td>Institution</td><td>Miva University</td></tr>
+            <tr><td>Graduating</td><td>2026</td></tr>
+            <tr><td>Focus areas</td><td>Data science, Machine Learning</td></tr>
+            <tr><td>Languages</td><td>JavaScript, Python, HTML/CSS, SQL</td></tr>
+          </table>
+
+          <div class="stat-row">
+            <!-- <div class="stat-card">
+              <span class="num">12+</span>
+              <span class="label">Projects shipped</span>
+            </div> -->
+            <div class="stat-card">
+              <span class="num">4.71/5.0</span>
+              <span class="label">Current CGPA</span>
+            </div>
+            <!-- <div class="stat-card">
+              <span class="num">5</span>
+              <span class="label">Hackathons</span>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHAT I'M ABOUT ===================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">// Around this site</span>
+          <h2>What you'll find here</h2>
+          <p>Four other pages, each doing one job.</p>
+        </div>
+        <div class="project-grid">
+          <div class="project-card">
+            <div class="project-body">
+              <h3>About Me</h3>
+              <p>Education, career goals, technical skills, and the things I do when I'm not coding.</p>
+              <div class="project-links"><a href="about.html">Read more →</a></div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-body">
+              <h3>Projects</h3>
+              <p>A sampling of what I've built, from a malaria-detection model to a login system with 2FA.</p>
+              <div class="project-links"><a href="projects.html">See the work →</a></div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-body">
+              <h3>Academic Planner</h3>
+              <p>A live, interactive task tracker I actually use to manage coursework deadlines.</p>
+              <div class="project-links"><a href="planner.html">Open planner →</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://github.com/dayveed24" target="_blank" rel="noopener">GitHub</a>
+        <!-- <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> -->
+        <a href="mailto:d.aliu-otokiti0060@miva.com">Email</a>
+      </div>
+      <p>&copy; <span id="year"></span> David Aliu-Otokiti.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
